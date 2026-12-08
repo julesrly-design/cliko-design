@@ -35,3 +35,6 @@ public/motion/sfx-mix.wav
 
 # short GTA 6 : piste mixée régénérable (npm run gta6:audio)
 public/gta6/mix.wav
+
+# vidéo longue GTA 6 PC : 127 Mo, au-delà de la limite GitHub (régénérable : npx remotion render src/index.ts PcLong)
+out/mz-gta6-pc-long.mp4
