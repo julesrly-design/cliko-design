@@ -1,13 +1,61 @@
 {
   "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
   "parts": [
-    { "scene": "hook", "title": "Intro", "say": "GTA 6 is finally out. Millions of people are playing it right now… but not on PC. So when is GTA 6 coming to PC? In this video: what Rockstar has actually confirmed, what the rumors say, what Rockstar's own history tells us, and the leak everyone is talking about. Let's go." },
-    { "scene": "confirmed", "title": "What's confirmed", "say": "First, the facts. GTA 6 launched on November 19, 2026, on PlayStation 5 and Xbox Series X and S. That's it. There is no PC version announced. No date, no system requirements, nothing. Take-Two's boss, Strauss Zelnick, said PC is becoming more and more important for the company. But when he was asked about a PC version, his answer was simple: any announcement will come from Rockstar. So officially… we're still waiting." },
-    { "scene": "history", "title": "Rockstar's history", "say": "But Rockstar has done this before. Every single time. GTA 4 came out on consoles in April 2008, and on PC in December. About eight months later. GTA 5 hit consoles in September 2013… and PC players waited until April 2015. Nineteen months. Red Dead Redemption 2 launched in October 2018, and reached PC in November 2019. About a year. So the pattern is clear: consoles first, PC later. And the wait has always been somewhere between eight and nineteen months." },
-    { "scene": "rumors", "title": "The rumors", "say": "Now the rumors. In October, GamesBeat reported, citing four industry sources, that Rockstar is targeting the first quarter of 2027 for the PC version. Rockstar didn't comment. Analyst Michael Pachter has said something similar: six or seven months after the console launch. If that's true, it would be the fastest PC port Rockstar has ever done. Remember, this is not confirmed. But two separate sources pointing to early to mid 2027 is worth paying attention to." },
-    { "scene": "why", "title": "Why the wait?", "say": "So why does Rockstar always make PC players wait? A few reasons come up again and again. PC means thousands of different hardware setups, so optimization takes time. Piracy and cheating are bigger risks on PC. And from a business point of view, launching twice means two big moments of hype… and a lot of people buy the game twice. With GTA 5, plenty of players did exactly that." },
-    { "scene": "leak", "title": "The leak", "say": "And then there's the leak. A group called Cyberleek claims it has an Xbox build of GTA 6, around 209 gigabytes, and says modders could get it running on PC within a week. Here's the reality: the main executable is reportedly missing, and there is no working Xbox Series emulator. And Rockstar has made it clear it will take legal action against illegal ports. Most importantly: if you see a GTA 6 PC download online right now… it's fake. At best it's a scam, at worst it's malware. Don't download it." },
-    { "scene": "prediction", "title": "My prediction", "say": "So, when is GTA 6 coming to PC? If the rumors are right, early 2027. If Rockstar follows its usual pattern, more like mid to late 2027. My prediction: an announcement in the next few months, and a release sometime in 2027. And honestly, the wait has usually been worth it. Rockstar's PC versions tend to run better, look sharper, and have the biggest modding scenes." },
-    { "scene": "outro", "title": "Outro", "say": "Would you wait for the PC version, or did you already buy it on console? Let me know in the comments. Subscribe to Mile Zero for more GTA 6, and I'll see you on the road." }
+    {
+      "scene": "hook",
+      "title": "Intro",
+      "say": "GTA 6 is finally out. Millions of people are playing it right now… but not on PC. So when is GTA 6 coming to PC? In this video: what Rockstar has actually confirmed, what the rumors say, what Rockstar's own history tells us, and the leak everyone is talking about. Let's go."
+    },
+    {
+      "scene": "confirmed",
+      "title": "What's confirmed",
+      "say": "First, the facts. GTA 6 launched on November 19, 2026, on PlayStation 5 and Xbox Series X and S. That's it. There is no PC version announced. No date, no system requirements, nothing. Take-Two's boss, Strauss Zelnick, said PC is becoming more and more important for the company. But when he was asked about a PC version, his answer was simple: any announcement will come from Rockstar. So officially… we're still waiting."
+    },
+    {
+      "scene": "history",
+      "title": "Rockstar's history",
+      "say": "But Rockstar has done this before. Every single time. GTA 4 came out on consoles in April 2008, and on PC in December. About eight months later. GTA 5 hit consoles in September 2013… and PC players waited until April 2015. Nineteen months. Red Dead Redemption 2 launched in October 2018, and reached PC in November 2019. About a year. So the pattern is clear: consoles first, PC later. And the wait has always been somewhere between eight and nineteen months."
+    },
+    {
+      "scene": "rumors",
+      "title": "The rumors",
+      "say": "Now the rumors. In October, GamesBeat reported, citing four industry sources, that Rockstar is targeting the first quarter of 2027 for the PC version. Rockstar didn't comment. Analyst Michael Pachter has said something similar: six or seven months after the console launch. If that's true, it would be the fastest PC port Rockstar has ever done. Remember, this is not confirmed. But two separate sources pointing to early to mid 2027 is worth paying attention to."
+    },
+    {
+      "scene": "why",
+      "title": "Why the wait?",
+      "say": "So why does Rockstar always make PC players wait? A few reasons come up again and again. PC means thousands of different hardware setups, so optimization takes time. Piracy and cheating are bigger risks on PC. And from a business point of view, launching twice means two big moments of hype… and a lot of people buy the game twice. With GTA 5, plenty of players did exactly that."
+    },
+    {
+      "scene": "leak",
+      "title": "The leak",
+      "say": "And then there's the leak. A group called Cyberleek claims it has an Xbox build of GTA 6, around 209 gigabytes, and says modders could get it running on PC within a week. Here's the reality: the main executable is reportedly missing, and there is no working Xbox Series emulator. And Rockstar has made it clear it will take legal action against illegal ports. Most importantly: if you see a GTA 6 PC download online right now… it's fake. At best it's a scam, at worst it's malware. Don't download it."
+    },
+    {
+      "scene": "prediction",
+      "title": "My prediction",
+      "say": "So, when is GTA 6 coming to PC? If the rumors are right, early 2027. If Rockstar follows its usual pattern, more like mid to late 2027. My prediction: an announcement in the next few months, and a release sometime in 2027. And honestly, the wait has usually been worth it. Rockstar's PC versions tend to run better, look sharper, and have the biggest modding scenes."
+    },
+    {
+      "scene": "outro",
+      "title": "Outro",
+      "say": "Would you wait for the PC version, or did you already buy it on console? Let me know in the comments. Subscribe to Mile Zero for more GTA 6, and I'll see you on the road."
+    },
+    {
+      "scene": "update",
+      "title": "Update: the DMCA notices",
+      "say": "And there's an update. On December 1st, Take-Two sent DMCA notices to GitHub against unofficial GTA 6 PC projects, and thousands of repositories were taken down. Here's the interesting part: the notices describe those projects as being built prior to Take-Two's commercial release. That's not an official announcement. But it's the strongest sign yet that a real PC version is coming."
+    }
+  ],
+  "order": [
+    "hook",
+    "confirmed",
+    "history",
+    "rumors",
+    "why",
+    "leak",
+    "update",
+    "prediction",
+    "outro"
   ]
 }
